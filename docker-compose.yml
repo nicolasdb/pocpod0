@@ -7,7 +7,7 @@ services:
   # here is pocpod0's own: oxigraph, which the connector still queries.
 
   oxigraph:
-    image: ghcr.io/oxigraph/oxigraph:0.5.6
+    image: ghcr.io/oxigraph/oxigraph:0.5.7
     container_name: oxigraph
     restart: unless-stopped
     ports:
